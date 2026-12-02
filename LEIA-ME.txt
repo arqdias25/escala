@@ -1,0 +1,18 @@
+ESCALA SHALLOM - APLICATIVO INSTALÁVEL (PWA)
+
+Conteúdo:
+- index.html: aplicativo
+- manifest.webmanifest: configuração de instalação
+- service-worker.js: funcionamento offline
+- icon-192.png e icon-512.png: ícones
+
+COMO USAR
+1. Publique todos os arquivos desta pasta em uma hospedagem HTTPS.
+2. Abra o endereço no Chrome ou Edge.
+3. Use o botão "Instalar app" ou o menu do navegador.
+
+Computador: Chrome/Edge > Instalar aplicativo.
+Android: Chrome > Instalar app ou Adicionar à tela inicial.
+iPhone/iPad: Safari > Compartilhar > Adicionar à Tela de Início.
+
+Observação: os dados continuam armazenados localmente no aparelho/navegador. Use a função de exportação do próprio aplicativo para manter cópias de segurança.
